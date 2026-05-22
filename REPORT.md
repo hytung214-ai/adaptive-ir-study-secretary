@@ -82,4 +82,5 @@ For example, the early skill design was only a set of scripts that behaved somew
 
 ## Links
 
-- GitHub repository: TODO
+- GitHub repository: https://github.com/hytung214-ai/adaptive-ir-study-secretary
+- Demo video: `demo.mkv` in the repository root

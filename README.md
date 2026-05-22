@@ -4,6 +4,8 @@ Adaptive IR Study Secretary is a local Python agent that helps manage a personal
 
 The project was built for an assignment about extending AI agents with Information Retrieval. The main idea is not just RAG answering, but a **memory consolidation loop**: temporary learning ideas can be saved, queued, previewed as Markdown note updates, approved by the user, backed up, written into knowledge cards, reindexed, and retrieved again in future answers.
 
+Demo video: [`demo.mkv`](demo.mkv)
+
 ## Key Contribution
 
 Most chatbots answer from conversation history or model knowledge. This agent keeps separate context layers and preserves source provenance:
@@ -279,6 +281,7 @@ Write actions such as note updates and rollback require explicit approval in the
 ├── docs/                      # Design notes and submission checklist
 ├── examples/                  # Demo script
 ├── desktop/                   # Prototype Tauri desktop client
+├── demo.mkv                   # Demo video
 ├── REPORT.md                  # Assignment report
 └── README.md
 ```
@@ -300,10 +303,11 @@ The desktop app starts `../desktop_bridge.py` automatically. See `desktop/README
 ## Report and Demo
 
 - Report: `REPORT.md`
+- Demo video: `demo.mkv`
 - Demo script: `examples/demo_script.md`
 - Submission checklist: `docs/submission_checklist.md`
 
-Fill in the GitHub and video links in `REPORT.md` before submission.
+The report includes the GitHub repository link and points to the local demo video file.
 
 ## Limitations
 
