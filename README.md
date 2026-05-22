@@ -282,7 +282,9 @@ Write actions such as note updates and rollback require explicit approval in the
 ├── examples/                  # Demo script
 ├── desktop/                   # Prototype Tauri desktop client
 ├── demo.mkv                   # Demo video
-├── REPORT.md                  # Assignment report
+├── Report.pdf                 # Final assignment report PDF
+├── REPORT.md                  # Markdown report source
+├── REPORT.tex                 # LaTeX report source
 └── README.md
 ```
 
@@ -302,7 +304,8 @@ The desktop app starts `../desktop_bridge.py` automatically. See `desktop/README
 
 ## Report and Demo
 
-- Report: `REPORT.md`
+- Final report: `Report.pdf`
+- Report source: `REPORT.md` and `REPORT.tex`
 - Demo video: `demo.mkv`
 - Demo script: `examples/demo_script.md`
 - Submission checklist: `docs/submission_checklist.md`
