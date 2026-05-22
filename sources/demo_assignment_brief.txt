@@ -1,0 +1,16 @@
+Demo assignment brief:
+
+The agent should demonstrate how information retrieval improves an AI agent's ability to find proper context before answering questions or performing tasks.
+
+A strong demonstration should show:
+
+1. Separate retrieval from personal notes, course-like source material, and working memory.
+2. Source provenance, so the user can inspect which context was used.
+3. A useful action loop, such as saving a temporary idea and converting it into an approved knowledge-card update.
+4. Reflection on how AI coding tools helped build the system and how the developer verified the result.
+
+For distinction-level work, the system should be presented as more than a generic chatbot. It should have a clear design idea, a focused use case, and a small evaluation showing that the IR extension helps the agent answer with grounded context.
+
+中文说明：
+
+这个 demo 材料用于测试 source_material 层。它强调 distinction 展示应该包含分层检索、来源可追踪、memory 到知识卡片的闭环，以及对 AI coding tools 的反思。

@@ -1,0 +1,17 @@
+[package]
+name = "adaptive-ir-study-secretary"
+version = "0.1.0"
+description = "Cross-platform desktop client for the Adaptive IR Study Secretary agent"
+authors = ["Adaptive IR Study Secretary"]
+edition = "2021"
+
+[lib]
+name = "adaptive_ir_study_secretary_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-shell = "2"

@@ -1,0 +1,6 @@
+# The Day 1 CLI skeleton uses only the Python standard library.
+# Later milestones may add:
+# openai
+# python-dotenv
+# pyyaml
+# scikit-learn

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Runtime output
+logs/
+*.log
+
+# Generated retrieval indexes
+index/vector_index.json
+
+# Desktop frontend dependencies and build output
+desktop/node_modules/
+desktop/dist/
+desktop/src-tauri/target/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

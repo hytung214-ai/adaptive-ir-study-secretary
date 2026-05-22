@@ -1,0 +1,11 @@
+Course assignment note:
+
+The project should demonstrate how an AI agent can be improved with information retrieval.
+
+The system should retrieve context from separate sources, show evidence, and explain how retrieval improves answer grounding.
+
+The implementation should be practical, runnable, and suitable for a demo.
+
+中文课程理解：
+
+这个作业重点不是训练新的 LLM，而是展示如何用信息检索改进 agent 的上下文质量。系统应该区分个人笔记、课程材料和 memory，并在回答中展示使用的来源。

@@ -1,0 +1,13 @@
+{
+  "vault_path": null,
+  "notes_paths": ["notes"],
+  "sources_paths": ["sources"],
+  "memory_path": "memory",
+  "index_path": "index/vector_index.json",
+  "backups_path": "backups",
+  "retrieval_mode": "local_embedding",
+  "embedding_provider": "ollama",
+  "embedding_model": "bge-m3:latest",
+  "embedding_base_url": "http://localhost:11434",
+  "embedding_max_chars": 200
+}
